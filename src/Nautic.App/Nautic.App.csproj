@@ -1,0 +1,229 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Nautic.App</RootNamespace>
+    <AssemblyName>Nautic</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\assets\brand\nautic.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\brand\nautic.ico" Link="Brand\nautic.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\assets\firmware\**\*" LinkBase="firmware" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\fonts\GameCube.ttf" Link="Fonts\GameCube.ttf" />
+    <Resource Include="..\..\assets\controllers\pads.json" Link="Controllers\pads.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <NauticNotice Include="..\..\assets\licenses\CommunityToolkit.Mvvm-MIT.txt" Id="mvvm" Title="MIT License and notices - CommunityToolkit.Mvvm" Covers="CommunityToolkit.Mvvm" Origin="the license and notices of the CommunityToolkit.Mvvm package" />
+    <NauticNotice Include="..\..\firmware\LICENSE" Id="gpl-2.0" Title="GNU General Public License, version 2" Covers="Dolphin Boot" Origin="firmware/LICENSE" />
+    <NauticNotice Include="..\..\firmware\CREDIT.md" Id="credits" Title="Original Cubeboot credits" Covers="Dolphin Boot" Origin="firmware/CREDIT.md, written by its authors" />
+    <NauticNotice Include="..\..\firmware\cubeboot\source\LICENSE-PCG-MIT.txt" Id="pcg" Title="MIT License - PCG random number generator" Covers="Dolphin Boot" Origin="firmware/cubeboot/source/LICENSE-PCG-MIT.txt" />
+    <NauticNotice Include="..\..\assets\licenses\dolphin-boot-parts.txt" Id="parts" Title="Notices of smaller parts of Dolphin Boot" Covers="ini, GRRLIB, pmalloc, libcsp, elf_abi.h, FatFs, tinf, rpl_vsnprintf.c" Origin="the source files or their projects, as named before each notice" />
+    <NauticNotice Include="..\..\assets\licenses\libogc2.txt" Id="libogc2" Title="Notices of libogc2" Covers="Dolphin Boot" Origin="the source files, as named before each notice" />
+    <NauticNotice Include="..\..\assets\licenses\newlib-picolibc-BSD.txt" Id="newlib" Title="Notices of newlib and picolibc" Covers="Dolphin Boot" Origin="the source files, as named before each notice" />
+    <NauticNotice Include="..\..\assets\licenses\Controllercons-OFL-1.1.txt" Id="controllercons" Title="SIL Open Font License 1.1 - Controllercons 2.1" Covers="Controller drawings" Origin="the license file of Controllercons" />
+  </ItemGroup>
+
+  <UsingTask TaskName="NauticWriteNotices" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Editorial ParameterType="System.String" Required="true" />
+      <Texts ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <Complete ParameterType="System.Boolean" />
+      <OutputFile ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.Collections.Generic" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Text" />
+      <Using Namespace="System.Text.RegularExpressions" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+string rule = new string('=', 78);
+Func<string, string> read = path => File.ReadAllText(path, Encoding.UTF8).Replace("\r\n", "\n").Replace('\r', '\n').Trim('\n');
+var body = new List<string>();
+var contents = new List<KeyValuePair<string, int>>(); // title, line in the body
+Action<string, string, string[]> heading = (entry, title, details) =>
+{
+    while (body.Count > 0 && body[body.Count - 1].Length == 0) body.RemoveAt(body.Count - 1);
+    body.Add(""); body.Add("");
+    contents.Add(new KeyValuePair<string, int>(entry, body.Count));
+    body.Add(rule); body.Add(title); body.AddRange(details); body.Add(rule); body.Add("");
+};
+
+string[] editorial = read(Editorial).Split('\n');
+string last = "";
+foreach (string line in editorial) if (line.StartsWith("## ")) last = line.Substring(3, 2);
+var numbers = new Dictionary<string, string>();
+foreach (var text in Texts) numbers.Add(text.GetMetadata("Id"), last + "." + (numbers.Count + 1));
+
+var introduction = new List<string>();
+bool started = false;
+foreach (string line in editorial)
+{
+    if (line.StartsWith("## ")) { started = true; heading(line.Substring(3), line.Substring(3), new string[0]); if (body.Count > 0) continue; }
+    string resolved = Regex.Replace(line, @"\[\[([a-z0-9.-]+)\]\]", match =>
+    {
+        string number;
+        if (numbers.TryGetValue(match.Groups[1].Value, out number)) return "Section " + number;
+        if (Complete) Log.LogError("THIRD-PARTY-NOTICES.txt refers to an unknown text: " + match.Value);
+        return "Section " + last; // a development build has no .NET runtime pack to take its texts from
+    });
+    if (started) { if (resolved.Length > 0 || body[body.Count - 1].Length > 0) body.Add(resolved); }
+    else introduction.Add(resolved);
+}
+
+foreach (var text in Texts)
+{
+    string title = numbers[text.GetMetadata("Id")] + "  " + text.GetMetadata("Title");
+    heading("    " + title, title, new[] { "", "Covers:  " + text.GetMetadata("Covers"), "Origin:  " + text.GetMetadata("Origin") });
+    body.AddRange(read(text.ItemSpec).Split('\n'));
+}
+
+var output = new List<string> { rule, "NAUTIC", "Third-Party Notices", rule, "" };
+while (introduction[introduction.Count - 1].Length == 0) introduction.RemoveAt(introduction.Count - 1);
+output.AddRange(introduction);
+output.AddRange(new[] { "", "", rule, "Contents", rule, "" });
+int first = output.Count + contents.Count + 1;
+foreach (var entry in contents)
+{
+    string title = entry.Key.Length > 66 ? entry.Key.Substring(0, 63) + "..." : entry.Key;
+    output.Add(title.PadRight(67) + ("line " + (first + entry.Value + 1)).PadLeft(11));
+}
+output.AddRange(body);
+Directory.CreateDirectory(Path.GetDirectoryName(OutputFile));
+File.WriteAllText(OutputFile, string.Join("\r\n", output) + "\r\n", new UTF8Encoding(true));
+]]></Code>
+    </Task>
+  </UsingTask>
+
+  <PropertyGroup>
+    <NauticNoticesEditorial>..\..\assets\licenses\THIRD-PARTY-NOTICES.txt</NauticNoticesEditorial>
+  </PropertyGroup>
+
+  <Target Name="NauticCheckNotices">
+    <Error Condition="!Exists('$(NauticNoticesEditorial)')" Text="The notices file was not found: $(NauticNoticesEditorial)" />
+    <Error Condition="!Exists('%(NauticNotice.FullPath)')" Text="A licence or notice file was not found: %(NauticNotice.Identity)" />
+  </Target>
+
+  <Target Name="NauticBuildNotices" AfterTargets="Build" DependsOnTargets="NauticCheckNotices" Condition="'$(OutDir)' != ''">
+    <NauticWriteNotices Editorial="$(NauticNoticesEditorial)" Texts="@(NauticNotice)" OutputFile="$(OutDir)ThirdPartyNotices.txt" />
+  </Target>
+
+  <Target Name="NauticThirdPartyNotices" AfterTargets="Publish" DependsOnTargets="NauticCheckNotices">
+    <ItemGroup Condition="'$(RuntimeIdentifier)' != ''">
+      <NauticRuntimeLicense Include="%(ResolvedRuntimePack.PackageDirectory)\LICENSE.TXT" Condition="'%(ResolvedRuntimePack.FrameworkName)' == 'Microsoft.NETCore.App'" Id="dotnet" Title="MIT License - .NET" Covers=".NET application host" Origin="LICENSE.TXT of the .NET runtime" />
+      <NauticRuntimeLicense Include="%(ResolvedRuntimePack.PackageDirectory)\THIRD-PARTY-NOTICES.TXT" Condition="'%(ResolvedRuntimePack.FrameworkName)' == 'Microsoft.NETCore.App'" Id="dotnet-notices" Title=".NET third-party notices" Covers=".NET application host" Origin="THIRD-PARTY-NOTICES.TXT of the .NET runtime" />
+    </ItemGroup>
+    <Error Condition="'$(RuntimeIdentifier)' != '' And '@(NauticRuntimeLicense)' == ''" Text="The .NET runtime licence files were not resolved." />
+    <Error Condition="!Exists('%(NauticRuntimeLicense.FullPath)')" Text="A .NET runtime licence file was not found: %(NauticRuntimeLicense.Identity)" />
+    <NauticWriteNotices Editorial="$(NauticNoticesEditorial)" Texts="@(NauticNotice);@(NauticRuntimeLicense)" Complete="true" OutputFile="$(PublishDir)ThirdPartyNotices.txt" />
+  </Target>
+
+  <Target Name="NauticCheckPackageFolder" BeforeTargets="PrepareForPublish" Condition="'$(NauticPackageLayout)' == 'true'">
+    <ItemGroup>
+      <NauticExisting Include="$(PublishDir)**\*" Condition="Exists('$(PublishDir)')" />
+    </ItemGroup>
+    <Error Condition="'@(NauticExisting)' != ''" Text="Publish the package into a new, empty folder: $(PublishDir) is not empty." />
+  </Target>
+
+  <UsingTask TaskName="NauticWriteManifest" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <PackageDir ParameterType="System.String" Required="true" />
+      <AppVersion ParameterType="System.String" Required="true" />
+      <Rid ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System" />
+      <Using Namespace="System.Collections.Generic" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Security.Cryptography" />
+      <Using Namespace="System.Text" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+string root = Path.GetFullPath(PackageDir).TrimEnd('\\', '/');
+string prefix = root + Path.DirectorySeparatorChar;
+string manifestRel = "System/manifest.json";
+var entries = new List<(string Rel, string Sha, long Size)>();
+foreach (string file in Directory.EnumerateFiles(root, "*", SearchOption.AllDirectories))
+{
+    string full = Path.GetFullPath(file);
+    string rel = full.Substring(prefix.Length).Replace('\\', '/');
+    if (string.Equals(rel, manifestRel, StringComparison.OrdinalIgnoreCase)) continue;
+    byte[] hash;
+    using (var sha = SHA256.Create())
+    using (var fs = File.OpenRead(full))
+    {
+        hash = sha.ComputeHash(fs);
+    }
+    var sbHash = new StringBuilder(64);
+    foreach (byte b in hash) sbHash.Append(b.ToString("x2"));
+    entries.Add((rel, sbHash.ToString(), new FileInfo(full).Length));
+}
+entries.Sort((a, b) => StringComparer.Ordinal.Compare(a.Rel, b.Rel));
+var sb = new StringBuilder();
+sb.Append("{\n");
+sb.Append("  \"format\": 1,\n");
+sb.Append("  \"version\": \"").Append(AppVersion).Append("\",\n");
+sb.Append("  \"rid\": \"").Append(Rid).Append("\",\n");
+sb.Append("  \"files\": [\n");
+for (int i = 0; i < entries.Count; i++)
+{
+    var e = entries[i];
+    sb.Append("    {\n");
+    sb.Append("      \"path\": \"").Append(e.Rel.Replace("\\", "\\\\").Replace("\"", "\\\"")).Append("\",\n");
+    sb.Append("      \"sha256\": \"").Append(e.Sha).Append("\",\n");
+    sb.Append("      \"size\": ").Append(e.Size).Append("\n");
+    sb.Append(i + 1 < entries.Count ? "    },\n" : "    }\n");
+}
+sb.Append("  ]\n");
+sb.Append("}\n");
+string outPath = Path.Combine(root, "System", "manifest.json");
+File.WriteAllText(outPath, sb.ToString(), new UTF8Encoding(false));
+]]></Code>
+    </Task>
+  </UsingTask>
+
+  <Target Name="NauticPackageLayout" AfterTargets="Publish" DependsOnTargets="NauticThirdPartyNotices" Condition="'$(NauticPackageLayout)' == 'true'">
+    <ItemGroup>
+      <NauticProgramFile Include="$(PublishDir)**\*" Exclude="$(PublishDir)$(AssemblyName).exe" />
+      <NauticEntry Include="$(AssemblyName).exe;$(AssemblyName) Settings.exe" />
+    </ItemGroup>
+    <Move SourceFiles="@(NauticProgramFile)" DestinationFiles="@(NauticProgramFile->'$(PublishDir)System\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Delete Files="$(PublishDir)$(AssemblyName).exe" />
+    <ItemGroup>
+      <NauticEmptyFolder Include="$([System.IO.Directory]::GetDirectories('$(PublishDir)'))" Exclude="$(PublishDir)System" />
+    </ItemGroup>
+    <RemoveDir Directories="@(NauticEmptyFolder)" />
+    <CreateAppHost AppHostSourcePath="$(AppHostSourcePath)"
+                   AppHostDestinationPath="$(PublishDir)%(NauticEntry.Identity)"
+                   AppBinaryName="System\$(AssemblyName)$(TargetExt)"
+                   IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
+                   WindowsGraphicalUserInterface="true"
+                   Retries="$(CopyRetryCount)"
+                   RetryDelayMilliseconds="$(CopyRetryDelayMilliseconds)" />
+    <CreateAppHost AppHostSourcePath="$(AppHostSourcePath)"
+                   AppHostDestinationPath="$(PublishDir)System\$(AssemblyName) Updater.exe"
+                   AppBinaryName="$(AssemblyName)$(TargetExt)"
+                   IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
+                   WindowsGraphicalUserInterface="true"
+                   Retries="$(CopyRetryCount)"
+                   RetryDelayMilliseconds="$(CopyRetryDelayMilliseconds)" />
+    <NauticWriteManifest PackageDir="$(PublishDir)" AppVersion="$(Version)" Rid="$(RuntimeIdentifier)" />
+  </Target>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Nautic.Core\Nautic.Core.csproj" />
+    <ProjectReference Include="..\Nautic.Dolphin\Nautic.Dolphin.csproj" />
+    <ProjectReference Include="..\Nautic.Platform.Windows\Nautic.Platform.Windows.csproj" />
+    <ProjectReference Include="..\Nautic.Presentation\Nautic.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>

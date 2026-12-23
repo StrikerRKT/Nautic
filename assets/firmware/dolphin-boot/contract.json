@@ -1,0 +1,53 @@
+{
+  "id": "dolphin-boot",
+  "status": "production",
+  "productionAllowed": true,
+  "description": "Dolphin Boot: DLGL layout version 4 at 0x81200100 (header, entries, per-banner CRC-32 table, fallback banner, optional boot logo) and a banner catalogue section staged at 0x80500000, which the loader checks and copies to ARAM [8, 16) MiB before BS2 starts; the menu reads banners from ARAM for the lines on screen. The menu offers up to supportedGames (1,024) games.",
+  "supportedGames": 1024,
+  "baseDol": {
+    "file": "dolphin-boot.dol",
+    "sha256": "F8859BB77FE442C70D9F2411EEC87B1DE3ACDB6F6B1BE136197DE01E5BE4C849"
+  },
+  "sectionAlignment": 32,
+  "reservedLimit": "0x812F0000",
+  "regions": [
+    {
+      "name": "bannerCatalog",
+      "magic": "0x43415447",
+      "address": "0x80500000",
+      "aramAddress": "0x00800000",
+      "headerBytes": 32,
+      "format": 4,
+      "maxPayloadBytes": 8388608,
+      "bannerBytes": 6144,
+      "maxBanners": 1365
+    },
+    {
+      "name": "config",
+      "magic": "0x43424346",
+      "address": "0x80F00000",
+      "headerBytes": 16,
+      "maxPayloadBytes": 65000
+    },
+    {
+      "name": "ipl",
+      "magic": "0xCB1B0100",
+      "address": "0x81000000",
+      "headerBytes": 32,
+      "maxPayloadBytes": 2097152
+    },
+    {
+      "name": "gameBlob",
+      "magic": "0x444C474C",
+      "address": "0x81200100",
+      "headerBytes": 96,
+      "format": 4,
+      "maxPayloadBytes": 982784,
+      "entryBytes": 352,
+      "bannerBytes": 6144,
+      "maxEntries": 1920,
+      "maxBanners": 1365
+    }
+  ],
+  "knownDefects": []
+}

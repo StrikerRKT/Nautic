@@ -1,0 +1,7 @@
+build/
+*.dol
+*.elf
+*.map
+*.gz
+# Copied from cubeboot/source/emu at build time
+patches/source/emu/

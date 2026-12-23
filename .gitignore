@@ -1,0 +1,46 @@
+# --- .NET build output ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.binlog
+
+# --- Runtime data (settings, caches, logs, generated DOLs) ---
+# "/" keeps the firmware's own patches/data/ in the repository on file systems without case.
+/Data/
+build/
+logs/
+*.log
+portable.txt
+
+# --- Nintendo firmware, games and extracted assets: never commit ---
+*.bin
+*.raw
+*.rvz
+*.iso
+*.gcm
+*.gcz
+*.ciso
+*.wbfs
+*.wia
+*.nkit.*
+*.m3u
+*.bnr
+*.gci
+*.sav
+bios/
+
+# --- Generated DOL/ELF images (the firmware's built program is allowed below) ---
+*.dol
+*.elf
+!assets/firmware/dolphin-boot/dolphin-boot.dol
+
+# --- Dolphin Boot's own data files are part of its source ---
+!firmware/patches/data/*.bin
+
+# --- Private keys and certificates: never commit ---
+*.pem
+*.key
+*.pfx
+*.p12

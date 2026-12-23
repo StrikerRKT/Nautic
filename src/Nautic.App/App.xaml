@@ -1,0 +1,22 @@
+<Application x:Class="Nautic.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:c="clr-namespace:Nautic.App.Controls"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Theme/Palette.Dark.xaml" />
+                <ResourceDictionary Source="Theme/Tokens.xaml" />
+                <ResourceDictionary Source="Theme/Icons.xaml" />
+                <ResourceDictionary Source="Theme/Controls.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <c:BoolVisibilityConverter x:Key="Visible" />
+            <c:BoolVisibilityConverter x:Key="Collapsed" Invert="True" />
+            <c:EnumIndexConverter x:Key="EnumIndex" />
+            <c:LeftMarginConverter x:Key="LeftMargin" />
+            <c:FileIconConverter x:Key="FileIcon" />
+            <c:CubeLogoImageConverter x:Key="CubeLogoImage" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

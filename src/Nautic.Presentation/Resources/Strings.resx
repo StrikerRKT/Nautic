@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Nautic</value></data>
+  <data name="Header_Configuration" xml:space="preserve"><value>Settings sections</value></data>
+  <data name="Header_OpenDolphin" xml:space="preserve"><value>Open Dolphin</value></data>
+  <data name="Notice_DolphinAlreadyOpen" xml:space="preserve"><value>Dolphin is already open. Windows did not let Nautic bring it to the front.</value></data>
+  <data name="Notice_OtherDolphinOpen" xml:space="preserve"><value>Another Dolphin is open. Close it to open the Dolphin selected in Nautic.</value></data>
+  <data name="Notice_DolphinOpenFailed" xml:space="preserve"><value>Dolphin could not be opened: {0}</value></data>
+  <data name="Header_About" xml:space="preserve"><value>About Nautic</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>General</value></data>
+  <data name="Tab_Library" xml:space="preserve"><value>Library</value></data>
+  <data name="Tab_Controllers" xml:space="preserve"><value>Controllers</value></data>
+  <data name="Tab_Appearance" xml:space="preserve"><value>Boot &amp; Menu</value></data>
+  <data name="General_Dolphin" xml:space="preserve"><value>Dolphin</value></data>
+  <data name="General_DolphinPlaceholder" xml:space="preserve"><value>Select Dolphin.exe</value></data>
+  <data name="General_BrowseDolphin" xml:space="preserve"><value>Browse for Dolphin.exe</value></data>
+  <data name="General_DolphinValid" xml:space="preserve"><value>Dolphin found</value></data>
+  <data name="General_UseDolphinProfile" xml:space="preserve"><value>Use Dolphin's user folder</value></data>
+  <data name="General_DolphinMissing" xml:space="preserve"><value>Dolphin not selected</value></data>
+  <data name="General_BiosRegion" xml:space="preserve"><value>BIOS region</value></data>
+  <data name="General_RegionFound" xml:space="preserve"><value>{0}: BIOS found</value></data>
+  <data name="General_RegionMissing" xml:space="preserve"><value>{0}: no BIOS found</value></data>
+  <data name="General_Bios" xml:space="preserve"><value>BIOS (IPL)</value></data>
+  <data name="General_BiosPlaceholder" xml:space="preserve"><value>Select IPL.bin</value></data>
+  <data name="General_DetectBios" xml:space="preserve"><value>Detect the BIOS in Dolphin's user folder</value></data>
+  <data name="General_BrowseBios" xml:space="preserve"><value>Browse for IPL.bin</value></data>
+  <data name="General_BiosValid" xml:space="preserve"><value>BIOS ready</value></data>
+  <data name="General_BiosMissing" xml:space="preserve"><value>BIOS missing for this region</value></data>
+  <data name="General_BiosLanguage" xml:space="preserve"><value>BIOS language</value></data>
+  <data name="BiosLanguage_0" xml:space="preserve"><value>English</value></data>
+  <data name="BiosLanguage_1" xml:space="preserve"><value>German</value></data>
+  <data name="BiosLanguage_2" xml:space="preserve"><value>French</value></data>
+  <data name="BiosLanguage_3" xml:space="preserve"><value>Spanish</value></data>
+  <data name="BiosLanguage_4" xml:space="preserve"><value>Italian</value></data>
+  <data name="BiosLanguage_5" xml:space="preserve"><value>Dutch</value></data>
+  <data name="BiosLanguage_Japanese" xml:space="preserve"><value>Japanese</value></data>
+  <data name="General_AppLanguage" xml:space="preserve"><value>Interface language</value></data>
+  <data name="General_Profile" xml:space="preserve"><value>User folder</value></data>
+  <data name="Library_Directories" xml:space="preserve"><value>Game directories</value></data>
+  <data name="Library_SharedTip" xml:space="preserve"><value>Shared with Dolphin: changes are saved to its Dolphin.ini immediately</value></data>
+  <data name="Library_AddFolder" xml:space="preserve"><value>Add game directory</value></data>
+  <data name="Library_RemoveFolder" xml:space="preserve"><value>Remove {0} from the list (no files are deleted)</value></data>
+  <data name="Library_FolderOffline" xml:space="preserve"><value>Not connected</value></data>
+  <data name="Library_FolderOfflineTip" xml:space="preserve"><value>The drive is not connected. The directory stays in the list; its games are shown when the drive is back.</value></data>
+  <data name="Library_NoFolders" xml:space="preserve"><value>No game directories. A directory added here is also used by Dolphin.</value></data>
+  <data name="Library_IncludeSubfolders" xml:space="preserve"><value>Search subfolders</value></data>
+  <data name="Library_Search" xml:space="preserve"><value>Search…</value></data>
+  <data name="Library_Refresh" xml:space="preserve"><value>Refresh library</value></data>
+  <data name="Library_ColTitle" xml:space="preserve"><value>Title</value></data>
+  <data name="Library_ColGameId" xml:space="preserve"><value>Game ID</value></data>
+  <data name="Library_ColRegion" xml:space="preserve"><value>Region</value></data>
+  <data name="Library_ColFormat" xml:space="preserve"><value>Format</value></data>
+  <data name="Library_NoGames" xml:space="preserve"><value>No games found</value></data>
+  <data name="Library_DuplicateTip" xml:space="preserve"><value>Same Game ID, disc and revision as another file (a copy or a modified game). Nothing is removed.</value></data>
+  <data name="Controllers_Device" xml:space="preserve"><value>Controller</value></data>
+  <data name="Controllers_Refresh" xml:space="preserve"><value>Refresh controllers</value></data>
+  <data name="Controllers_NoDevices" xml:space="preserve"><value>No controllers connected</value></data>
+  <data name="Controllers_Igr" xml:space="preserve"><value>Returns from the game to the Nautic menu (in-game reset, IGR)</value></data>
+  <data name="Controllers_Capture" xml:space="preserve"><value>Capture</value></data>
+  <data name="Controllers_Test" xml:space="preserve"><value>Test</value></data>
+  <data name="Controllers_Hold" xml:space="preserve"><value>Hold duration</value></data>
+  <data name="Controllers_HoldTip" xml:space="preserve"><value>Between {0} and {1} ms</value></data>
+  <data name="Controllers_Exit" xml:space="preserve"><value>Exit Nautic</value></data>
+  <data name="ExitMode_Off" xml:space="preserve"><value>Disabled</value></data>
+  <data name="ExitMode_Own" xml:space="preserve"><value>Custom combination</value></data>
+  <data name="ExitMode_Same" xml:space="preserve"><value>Same as Return to menu</value></data>
+  <data name="Controllers_Conflict" xml:space="preserve"><value>May trigger menu actions before exit.</value></data>
+  <data name="Controllers_Advanced" xml:space="preserve"><value>Advanced options</value></data>
+  <data name="Controllers_Analog" xml:space="preserve"><value>Allow analog inputs</value></data>
+  <data name="Controllers_Restore" xml:space="preserve"><value>Restore defaults for this controller</value></data>
+  <data name="Appearance_Preview" xml:space="preserve"><value>Menu preview</value></data>
+  <data name="Appearance_Selected" xml:space="preserve"><value>Selected</value></data>
+  <data name="Appearance_Layout" xml:space="preserve"><value>Layout</value></data>
+  <data name="Layout_Small" xml:space="preserve"><value>Small banners</value></data>
+  <data name="Layout_Square" xml:space="preserve"><value>Square icons</value></data>
+  <data name="Layout_Large" xml:space="preserve"><value>Large banners</value></data>
+  <data name="Appearance_Title" xml:space="preserve"><value>Title</value></data>
+  <data name="Appearance_RestoreOriginal" xml:space="preserve"><value>Restore original</value></data>
+  <data name="Appearance_Theme" xml:space="preserve"><value>Main color</value></data>
+  <data name="Appearance_Original" xml:space="preserve"><value>Original</value></data>
+  <data name="Appearance_OriginalName" xml:space="preserve"><value>Original color</value></data>
+  <data name="Appearance_CustomColor" xml:space="preserve"><value>Custom…</value></data>
+  <data name="Appearance_CustomColorIs" xml:space="preserve"><value>Custom color {0}</value></data>
+  <data name="Appearance_BootCube" xml:space="preserve"><value>Cube</value></data>
+  <data name="Appearance_GridCubes" xml:space="preserve"><value>Grid</value></data>
+  <data name="Appearance_Panel" xml:space="preserve"><value>Bottom panel</value></data>
+  <data name="Appearance_ScrollTitles" xml:space="preserve"><value>Scroll long titles</value></data>
+  <data name="Appearance_ScrollSpeed" xml:space="preserve"><value>Speed</value></data>
+  <data name="Appearance_SpeedSlow" xml:space="preserve"><value>Slow</value></data>
+  <data name="Appearance_SpeedNormal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Appearance_SpeedFast" xml:space="preserve"><value>Fast</value></data>
+  <data name="Appearance_TitleUnsupported" xml:space="preserve"><value>The title supports Western characters, or Japanese with plain ASCII letters; “{0}” cannot be shown.</value></data>
+  <data name="Appearance_TitleTooLong" xml:space="preserve"><value>The menu title can have up to {0} characters ({1} Japanese full-width characters).</value></data>
+  <data name="Palette_Blue" xml:space="preserve"><value>Blue palette</value></data>
+  <data name="Palette_Green" xml:space="preserve"><value>Green palette</value></data>
+  <data name="Palette_Yellow" xml:space="preserve"><value>Yellow palette</value></data>
+  <data name="Palette_Orange" xml:space="preserve"><value>Orange palette</value></data>
+  <data name="Palette_Red" xml:space="preserve"><value>Red palette</value></data>
+  <data name="Palette_Purple" xml:space="preserve"><value>Purple palette</value></data>
+  <data name="Footer_Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="Footer_DolphinRequired" xml:space="preserve"><value>Dolphin not set</value></data>
+  <data name="Footer_BiosRequired" xml:space="preserve"><value>BIOS not set</value></data>
+  <data name="Footer_Fullscreen" xml:space="preserve"><value>Fullscreen</value></data>
+  <data name="Footer_Launch" xml:space="preserve"><value>Launch Nautic</value></data>
+  <data name="Dialog_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="About_Title" xml:space="preserve"><value>About Nautic</value></data>
+  <data name="About_Name" xml:space="preserve"><value>Nautic</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>GameCube boot menu for Dolphin.</value></data>
+  <data name="About_Author" xml:space="preserve"><value>Created and maintained by StrikerRKT</value></data>
+  <data name="About_Credits" xml:space="preserve"><value>Menu: Dolphin Boot, adapted from CubiBoot New UI (DarthMotzkus) and cubiboot (makeo).
+Boot logo typeface: GAMECUBEN, by bleutuna.com and Q Manning.
+Controller drawings: Controllercons, by Kieran McClung.
+Game names: GameTDB, read from your Dolphin installation.</value></data>
+  <data name="About_Licenses" xml:space="preserve"><value>Licenses and attributions</value></data>
+  <data name="Capture_Title" xml:space="preserve"><value>Capture combination</value></data>
+  <data name="Capture_Waiting" xml:space="preserve"><value>Waiting for buttons…</value></data>
+  <data name="General_DolphinNotFound" xml:space="preserve"><value>Dolphin.exe was not found at this path</value></data>
+  <data name="General_DriveUnavailable" xml:space="preserve"><value>The drive is not connected</value></data>
+  <data name="General_NotDolphin" xml:space="preserve"><value>This file is not Dolphin.exe</value></data>
+  <data name="General_DolphinToolMissing" xml:space="preserve"><value>DolphinTool.exe is missing beside Dolphin.exe</value></data>
+  <data name="General_Version" xml:space="preserve"><value>Dolphin {0}</value></data>
+  <data name="General_VersionUntested" xml:space="preserve"><value>Dolphin {0} (not tested with Nautic)</value></data>
+  <data name="General_VersionUnsupported" xml:space="preserve"><value>Dolphin {0}: its DolphinTool lacks options Nautic needs</value></data>
+  <data name="General_VersionUnknown" xml:space="preserve"><value>Version not recognized</value></data>
+  <data name="General_ProfileNotFound" xml:space="preserve"><value>user folder not created yet</value></data>
+  <data name="ProfileOrigin_Portable" xml:space="preserve"><value>portable user folder</value></data>
+  <data name="ProfileOrigin_Registry" xml:space="preserve"><value>user folder set in the Windows registry</value></data>
+  <data name="ProfileOrigin_Documents" xml:space="preserve"><value>user folder in Documents</value></data>
+  <data name="ProfileOrigin_AppData" xml:space="preserve"><value>user folder in AppData</value></data>
+  <data name="ProfileOrigin_ExecutableFolder" xml:space="preserve"><value>user folder beside Dolphin.exe</value></data>
+  <data name="ProfileOrigin_Custom" xml:space="preserve"><value>custom user folder</value></data>
+  <data name="ProfileOrigin_Isolated" xml:space="preserve"><value>isolated Nautic user folder</value></data>
+  <data name="General_BiosWrongSize" xml:space="preserve"><value>Not a GameCube IPL dump (it must be 2 MiB)</value></data>
+  <data name="General_BiosUnreadable" xml:space="preserve"><value>The file cannot be read</value></data>
+  <data name="General_BiosWrongRegion" xml:space="preserve"><value>This BIOS belongs to another region</value></data>
+  <data name="General_BiosNotFound" xml:space="preserve"><value>File not found</value></data>
+  <data name="Library_FolderOk" xml:space="preserve"><value>Available</value></data>
+  <data name="Library_FolderMissing" xml:space="preserve"><value>Not found</value></data>
+  <data name="Library_FolderMissingTip" xml:space="preserve"><value>The directory does not exist. It stays in the list until you remove it.</value></data>
+  <data name="Library_FolderUnreadable" xml:space="preserve"><value>Cannot be read</value></data>
+  <data name="Library_FolderUnreadableTip" xml:space="preserve"><value>Windows denied access to this directory.</value></data>
+  <data name="Library_NeedsDolphin" xml:space="preserve"><value>Select Dolphin in General: its game directories are shown here.</value></data>
+  <data name="Library_ProfileMissing" xml:space="preserve"><value>Dolphin's user folder was not found.</value></data>
+  <data name="Library_Scanning" xml:space="preserve"><value>Reading games… {0}/{1}</value></data>
+  <data name="Library_ScanningStart" xml:space="preserve"><value>Reading games…</value></data>
+  <data name="Library_ExcludedWii" xml:space="preserve"><value>Not listed: {0} Wii games</value></data>
+  <data name="Library_ExcludedOther" xml:space="preserve"><value>Not listed: {0} files that are not GameCube discs or cannot be read</value></data>
+  <data name="Library_ExcludedBoth" xml:space="preserve"><value>Not listed: {0} Wii games, {1} other files</value></data>
+  <data name="Library_DolphinRunning" xml:space="preserve"><value>Close Dolphin to change the game directories: Dolphin saves its settings when it closes and would undo the change.</value></data>
+  <data name="Library_ChangedOnDisk" xml:space="preserve"><value>Dolphin.ini changed outside Nautic and the list was reloaded. Retry to apply your change to it.</value></data>
+  <data name="Library_SaveFailed" xml:space="preserve"><value>Dolphin.ini could not be saved ({0}). Nothing was changed.</value></data>
+  <data name="Library_ReadFailed" xml:space="preserve"><value>Dolphin.ini could not be read: {0}</value></data>
+  <data name="Library_ScanFailed" xml:space="preserve"><value>The games could not be read: {0}</value></data>
+  <data name="Library_Retry" xml:space="preserve"><value>Retry</value></data>
+  <data name="Notice_DolphinDetected" xml:space="preserve"><value>Dolphin found: {0}. It is saved with your next change or when you launch.</value></data>
+  <data name="Notice_BiosNeedsDolphin" xml:space="preserve"><value>Select Dolphin first: the BIOS is looked for in its user folder.</value></data>
+  <data name="Notice_BiosNotDetected" xml:space="preserve"><value>No {0} BIOS in Dolphin's user folder. Browse for the file.</value></data>
+  <data name="Notice_SaveFailed" xml:space="preserve"><value>The settings could not be saved: {0}</value></data>
+  <data name="Notice_SettingsRecovered" xml:space="preserve"><value>The settings file could not be read; a copy was set aside and the defaults are used.</value></data>
+  <data name="Fatal_Message" xml:space="preserve"><value>Nautic hit an unexpected error and must close. Dolphin, if open, is not closed.
+{0}</value></data>
+  <data name="Fatal_LogAt" xml:space="preserve"><value>Details were saved in:
+{0}</value></data>
+  <data name="Fatal_NoLog" xml:space="preserve"><value>The details could not be saved.</value></data>
+  <data name="Notice_CacheNotSaved" xml:space="preserve"><value>The game list is complete, but its cache could not be saved; the next scan reads the games again.</value></data>
+  <data name="Notice_SettingsUnavailable" xml:space="preserve"><value>The settings file could not be opened (it is in use or access is denied). Defaults are shown read-only: nothing is saved and Dolphin is not changed until Nautic is restarted with the file available.</value></data>
+  <data name="Notice_SettingsReadOnly" xml:space="preserve"><value>These settings were saved by a newer Nautic and are not overwritten.</value></data>
+  <data name="Controllers_NoCombination" xml:space="preserve"><value>None yet: capture one</value></data>
+  <data name="Controllers_NeedsCombination" xml:space="preserve"><value>Capture a combination first: this controller's options are saved with it.</value></data>
+  <data name="Controllers_NeedsExitCombination" xml:space="preserve"><value>Capture the exit combination; until then this controller's changes are not saved.</value></data>
+  <data name="Controllers_NeedsIgrCombination" xml:space="preserve"><value>This controller has no Return to menu combination to share: capture one or use a custom exit combination.</value></data>
+  <data name="Controllers_NeedsAnalog" xml:space="preserve"><value>The combination uses analog inputs: allow them in the advanced options.</value></data>
+  <data name="Controllers_TestStop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Controllers_TestPress" xml:space="preserve"><value>Hold the combination: {0} of {1} controls</value></data>
+  <data name="Controllers_TestHolding" xml:space="preserve"><value>Complete combination, holding… {0} %</value></data>
+  <data name="Controllers_TestPassed" xml:space="preserve"><value>Combination recognized (test only; nothing was done).</value></data>
+  <data name="Controllers_TestDisconnected" xml:space="preserve"><value>Test stopped: the controller disconnected.</value></data>
+  <data name="Controllers_TestNoCombination" xml:space="preserve"><value>No combination to test: capture one.</value></data>
+  <data name="Controllers_TestIgrOff" xml:space="preserve"><value>Return to menu is off for this controller.</value></data>
+  <data name="Controllers_Threshold" xml:space="preserve"><value>Threshold</value></data>
+  <data name="Controllers_Deadzone" xml:space="preserve"><value>Dead zone</value></data>
+  <data name="Controllers_Hysteresis" xml:space="preserve"><value>Hysteresis</value></data>
+  <data name="Controllers_AnalogTip" xml:space="preserve"><value>Sticks and analog triggers count as pressed past the threshold. Off by default, so a drifting stick never joins a combination.</value></data>
+  <data name="Capture_TitleExit" xml:space="preserve"><value>Capture exit combination</value></data>
+  <data name="Capture_Release" xml:space="preserve"><value>Release every button…</value></data>
+  <data name="Capture_Pressing" xml:space="preserve"><value>Release the buttons to finish</value></data>
+  <data name="Capture_Done" xml:space="preserve"><value>Combination captured</value></data>
+  <data name="Capture_Disconnected" xml:space="preserve"><value>The controller disconnected. Connect it and try again.</value></data>
+  <data name="Capture_TooMany" xml:space="preserve"><value>More than {0} controls: try again.</value></data>
+  <data name="Capture_TooFew" xml:space="preserve"><value>At least {0} controls are needed: try again.</value></data>
+  <data name="Capture_Invalid" xml:space="preserve"><value>This combination cannot be used: try again.</value></data>
+  <data name="Capture_Timeout" xml:space="preserve"><value>No combination in 10 seconds: try again.</value></data>
+  <data name="Capture_Retry" xml:space="preserve"><value>Try again</value></data>
+  <data name="Capture_DigitalOnly" xml:space="preserve"><value>Buttons, triggers and D-pad only (analog inputs off)</value></data>
+  <data name="Capture_AnalogOn" xml:space="preserve"><value>Analog inputs allowed</value></data>
+  <data name="Notice_NoDefaultCombination" xml:space="preserve"><value>No known default for this controller: capture a combination.</value></data>
+  <data name="Notice_ControllerDisconnected" xml:space="preserve"><value>{0} disconnected; its changes are kept.</value></data>
+  <data name="Setup_Title" xml:space="preserve"><value>Set up Nautic</value></data>
+  <data name="Setup_Review" xml:space="preserve"><value>Review what Nautic found.</value></data>
+  <data name="Setup_Complete" xml:space="preserve"><value>Complete setup to continue.</value></data>
+  <data name="Setup_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Setup_RequiredFiles" xml:space="preserve"><value>Required files</value></data>
+  <data name="Setup_Optional" xml:space="preserve"><value>Optional</value></data>
+  <data name="Setup_Executable" xml:space="preserve"><value>Executable</value></data>
+  <data name="Setup_File" xml:space="preserve"><value>File</value></data>
+  <data name="Setup_Regions" xml:space="preserve"><value>Available regions</value></data>
+  <data name="Setup_Region" xml:space="preserve"><value>Region</value></data>
+  <data name="Setup_Browse" xml:space="preserve"><value>Browse</value></data>
+  <data name="Setup_Resolve" xml:space="preserve"><value>Resolve</value></data>
+  <data name="Setup_Pending" xml:space="preserve"><value>Pending</value></data>
+  <data name="Setup_DolphinNotFound" xml:space="preserve"><value>Dolphin.exe was not found</value></data>
+  <data name="Setup_ToolMissing" xml:space="preserve"><value>DolphinTool.exe is missing</value></data>
+  <data name="Setup_ProfileNotFound" xml:space="preserve"><value>User folder not found</value></data>
+  <data name="Setup_BiosNotFound" xml:space="preserve"><value>IPL.bin was not found</value></data>
+  <data name="Setup_WaitDolphin" xml:space="preserve"><value>Set up Dolphin first</value></data>
+  <data name="Setup_WaitDolphinLine" xml:space="preserve"><value>Set up Dolphin first.</value></data>
+  <data name="Setup_DolphinHint" xml:space="preserve"><value>Select Dolphin.exe from a Dolphin installation.</value></data>
+  <data name="Setup_ToolHint" xml:space="preserve"><value>DolphinTool.exe must be beside Dolphin.exe. Select a complete Dolphin installation.</value></data>
+  <data name="Setup_ProfileHint" xml:space="preserve"><value>Dolphin has not created its user folder yet: open Dolphin once, close it, then check again.</value></data>
+  <data name="Setup_BiosHint" xml:space="preserve"><value>One region is enough. Choose a BIOS dump of your own.</value></data>
+  <data name="Setup_Games" xml:space="preserve"><value>Game directories</value></data>
+  <data name="Setup_NoFolders" xml:space="preserve"><value>No directories</value></data>
+  <data name="Setup_FolderOne" xml:space="preserve"><value>{0} Dolphin directory</value></data>
+  <data name="Setup_FolderMany" xml:space="preserve"><value>{0} Dolphin directories</value></data>
+  <data name="Setup_GameOne" xml:space="preserve"><value>{0} game</value></data>
+  <data name="Setup_GameMany" xml:space="preserve"><value>{0} games</value></data>
+  <data name="Setup_FolderHint" xml:space="preserve"><value>Directories are added to Dolphin immediately.</value></data>
+  <data name="Setup_AddFolder" xml:space="preserve"><value>+ Add directory</value></data>
+  <data name="Setup_FolderAdded" xml:space="preserve"><value>Directory added to Dolphin.</value></data>
+  <data name="Setup_NeedsDolphin" xml:space="preserve"><value>Select a Dolphin installation.</value></data>
+  <data name="Setup_NeedsProfile" xml:space="preserve"><value>Open Dolphin once to create its user folder.</value></data>
+  <data name="Setup_NeedsBios" xml:space="preserve"><value>Select a valid BIOS.</value></data>
+  <data name="Setup_Ready" xml:space="preserve"><value>Everything required is ready.</value></data>
+  <data name="Setup_Later" xml:space="preserve"><value>Later</value></data>
+  <data name="Setup_Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Footer_StopSession" xml:space="preserve"><value>Stop</value></data>
+  <data name="Footer_LaunchTip" xml:space="preserve"><value>Starts the Nautic menu in Dolphin.</value></data>
+  <data name="Notice_SessionFailed" xml:space="preserve"><value>The Nautic session ended with an error: {0} The details are in the session log.</value></data>
+  <data name="Notice_PreferenceDolphinRunning" xml:space="preserve"><value>Close Dolphin to change this setting: Dolphin saves its settings when it closes and would undo the change.</value></data>
+  <data name="Notice_PreferenceChangedOnDisk" xml:space="preserve"><value>Dolphin.ini changed outside Nautic; its current value is shown. Try again.</value></data>
+  <data name="Notice_CloseDolphin" xml:space="preserve"><value>Close Dolphin before starting Nautic.</value></data>
+  <data name="Notice_SessionAlreadyRunning" xml:space="preserve"><value>A Nautic session is already running.</value></data>
+  <data name="Session_Validating" xml:space="preserve"><value>Checking Dolphin, the BIOS and the firmware…</value></data>
+  <data name="Session_Preparing" xml:space="preserve"><value>Preparing the menu and the game library…</value></data>
+  <data name="Session_StartingMenu" xml:space="preserve"><value>Starting the menu…</value></data>
+  <data name="Session_MenuReady" xml:space="preserve"><value>Menu ready</value></data>
+  <data name="Session_StartingGame" xml:space="preserve"><value>Starting the game…</value></data>
+  <data name="Session_PlayingGame" xml:space="preserve"><value>Playing: {0}</value></data>
+  <data name="Session_ReturningToMenu" xml:space="preserve"><value>Returning to the menu…</value></data>
+  <data name="Session_Stopping" xml:space="preserve"><value>Stopping the session…</value></data>
+  <data name="Session_StopGameQuestion" xml:space="preserve"><value>Stop the session? Unsaved progress will be lost, and a memory card being written may be damaged.</value></data>
+  <data name="Session_SlowDolphin" xml:space="preserve"><value>Dolphin is taking longer to respond.
+You can stop the session or keep waiting.</value></data>
+  <data name="Session_SlowMenu" xml:space="preserve"><value>The menu is taking longer to start.
+You can stop the session or keep waiting.</value></data>
+  <data name="Session_KeepWaiting" xml:space="preserve"><value>Wait</value></data>
+  <data name="Session_Failed_Validation" xml:space="preserve"><value>Dolphin, the BIOS or the game directories cannot be used. Check General and Library.</value></data>
+  <data name="Session_Failed_NoGames" xml:space="preserve"><value>There are no usable GameCube games in the game directories.</value></data>
+  <data name="Session_Failed_Preparation" xml:space="preserve"><value>The game library could not be prepared.</value></data>
+  <data name="Session_Failed_MenuStart" xml:space="preserve"><value>Dolphin could not start the Nautic menu.</value></data>
+  <data name="Session_Failed_MenuLink" xml:space="preserve"><value>The Nautic menu did not respond. This Dolphin version may not be compatible.</value></data>
+  <data name="Session_Failed_Game" xml:space="preserve"><value>The game failed to start or stopped with an error.</value></data>
+  <data name="Session_Failed_DolphinClosed" xml:space="preserve"><value>Dolphin closed unexpectedly.</value></data>
+  <data name="Session_Failed_Unexpected" xml:space="preserve"><value>An unexpected error occurred.</value></data>
+  <data name="Session_ExitHold" xml:space="preserve"><value>Keep holding to exit · release to cancel</value></data>
+  <data name="Launch_OpenSettingsQuestion" xml:space="preserve"><value>{0}
+
+Open Nautic Settings?</value></data>
+  <data name="Library_UnsupportedFormat" xml:space="preserve"><value>Nautic does not edit Dolphin.ini in its current format (it must be UTF-8 with one kind of line ending). Nothing was changed.</value></data>
+  <data name="Appearance_Logo" xml:space="preserve"><value>Logo</value></data>
+  <data name="Appearance_LogoOriginal" xml:space="preserve"><value>Original</value></data>
+  <data name="Appearance_LogoCustom" xml:space="preserve"><value>Custom logo</value></data>
+  <data name="Appearance_LogoMissing" xml:space="preserve"><value>The custom logo file is missing or damaged; the original logo is used.</value></data>
+  <data name="Appearance_LogoTooLarge" xml:space="preserve"><value>The image is too large (at most 32 MB and 4096 × 4096 pixels).</value></data>
+  <data name="Appearance_LogoUnreadable" xml:space="preserve"><value>The file could not be read as an image.</value></data>
+  <data name="General_Executable" xml:space="preserve"><value>Executable</value></data>
+  <data name="General_SectionBios" xml:space="preserve"><value>BIOS (IPL)</value></data>
+  <data name="General_File" xml:space="preserve"><value>File</value></data>
+  <data name="General_Region" xml:space="preserve"><value>Region</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="General_BiosLanguageFixed" xml:space="preserve"><value>Set by the region</value></data>
+  <data name="General_FullscreenTip" xml:space="preserve"><value>Dolphin setting; saved immediately</value></data>
+  <data name="General_SectionApplication" xml:space="preserve"><value>Application</value></data>
+  <data name="Library_CountFiltered" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Library_FilterRegion" xml:space="preserve"><value>Region filter</value></data>
+  <data name="Library_FilterFormat" xml:space="preserve"><value>Format filter</value></data>
+  <data name="Library_FilterRegionAll" xml:space="preserve"><value>All regions</value></data>
+  <data name="Library_FilterFormatAll" xml:space="preserve"><value>All formats</value></data>
+  <data name="Library_NotSent" xml:space="preserve"><value>{0} entries do not fit in the menu and will not be sent ({1} fit).</value></data>
+  <data name="Library_NotSentTip" xml:space="preserve"><value>Not sent to the menu: it does not fit</value></data>
+  <data name="Library_NoGameId" xml:space="preserve"><value>No Game ID</value></data>
+  <data name="Library_FoldersSummary" xml:space="preserve"><value>{0} directories shared with Dolphin</value></data>
+  <data name="Library_FoldersProblem" xml:space="preserve"><value>{0} not available</value></data>
+  <data name="Library_ColBanner" xml:space="preserve"><value>Banner</value></data>
+  <data name="Library_NoBanner" xml:space="preserve"><value>No banner</value></data>
+  <data name="Library_ProgramNoBanner" xml:space="preserve"><value>Program without a banner</value></data>
+  <data name="Library_SearchName" xml:space="preserve"><value>Search by title, internal name or Game ID</value></data>
+  <data name="Pad_Xbox360" xml:space="preserve"><value>Xbox 360 controller</value></data>
+  <data name="Pad_XboxOne" xml:space="preserve"><value>Xbox One controller</value></data>
+  <data name="Pad_XboxSeries" xml:space="preserve"><value>Xbox Series controller</value></data>
+  <data name="Pad_DualShock4" xml:space="preserve"><value>DualShock 4</value></data>
+  <data name="Pad_DualSense" xml:space="preserve"><value>DualSense</value></data>
+  <data name="Pad_SwitchPro" xml:space="preserve"><value>Switch Pro Controller</value></data>
+  <data name="Pad_XInputSlot" xml:space="preserve"><value>XInput, port {0}</value></data>
+  <data name="Pad_MayBeCompatible" xml:space="preserve"><value>may be a compatible controller</value></data>
+  <data name="Pad_NotReadable" xml:space="preserve"><value>Nautic cannot read this button</value></data>
+  <data name="Pad_Drawing" xml:space="preserve"><value>Controller drawing</value></data>
+  <data name="Capture_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Capture_Accept" xml:space="preserve"><value>Accept</value></data>
+  <data name="Capture_Rules" xml:space="preserve"><value>Hold 2 to 8 controls, then release them · Esc cancels</value></data>
+  <data name="Controllers_ExitInfo" xml:space="preserve"><value>Works only in the menu, not during a game</value></data>
+  <data name="Controllers_SectionReturn" xml:space="preserve"><value>Return to menu</value></data>
+  <data name="Controllers_SectionExit" xml:space="preserve"><value>Exit</value></data>
+  <data name="Appearance_Inherit" xml:space="preserve"><value>Inherit</value></data>
+  <data name="Appearance_InheritName" xml:space="preserve"><value>Inherit ({0})</value></data>
+  <data name="Appearance_InheritOriginal" xml:space="preserve"><value>Inherit the original color</value></data>
+  <data name="Appearance_SavedPalette" xml:space="preserve"><value>Palette saved by an earlier version</value></data>
+  <data name="Appearance_ViewBoot" xml:space="preserve"><value>Boot</value></data>
+  <data name="Appearance_ViewMenu" xml:space="preserve"><value>Menu</value></data>
+  <data name="Appearance_Views" xml:space="preserve"><value>Boot &amp; Menu views</value></data>
+  <data name="Appearance_PreviewNoGames" xml:space="preserve"><value>No games</value></data>
+  <data name="Appearance_BootPreview" xml:space="preserve"><value>Boot preview</value></data>
+  <data name="Appearance_LogoText" xml:space="preserve"><value>Text</value></data>
+  <data name="Appearance_LogoTextField" xml:space="preserve"><value>Logo text</value></data>
+  <data name="Appearance_LogoColor" xml:space="preserve"><value>Logo color</value></data>
+  <data name="Appearance_LogoImage" xml:space="preserve"><value>Imported image</value></data>
+  <data name="Appearance_LogoImageTip" xml:space="preserve"><value>Image imported by an earlier version</value></data>
+  <data name="Appearance_LogoEmpty" xml:space="preserve"><value>Type the logo text.</value></data>
+  <data name="Appearance_LogoUnsupported" xml:space="preserve"><value>Cannot be drawn: {0}</value></data>
+  <data name="Appearance_LogoTooLong" xml:space="preserve"><value>Too long to be legible.</value></data>
+  <data name="ColorPicker_Title" xml:space="preserve"><value>Color</value></data>
+  <data name="ColorPicker_Area" xml:space="preserve"><value>Saturation and brightness</value></data>
+  <data name="ColorPicker_Hue" xml:space="preserve"><value>Hue</value></data>
+  <data name="ColorPicker_Old" xml:space="preserve"><value>Current color</value></data>
+  <data name="ColorPicker_New" xml:space="preserve"><value>New color</value></data>
+  <data name="ColorPicker_Red" xml:space="preserve"><value>R</value></data>
+  <data name="ColorPicker_Green" xml:space="preserve"><value>G</value></data>
+  <data name="ColorPicker_Blue" xml:space="preserve"><value>B</value></data>
+  <data name="ColorPicker_Accept" xml:space="preserve"><value>Accept</value></data>
+  <data name="ColorPicker_HexInvalid" xml:space="preserve"><value>Write six hexadecimal digits, such as #8A2BE2.</value></data>
+  <data name="Setup_StateOk" xml:space="preserve"><value>OK</value></data>
+  <data name="Setup_StateWarn" xml:space="preserve"><value>Needs attention</value></data>
+  <data name="Setup_StateWait" xml:space="preserve"><value>Waiting</value></data>
+  <data name="About_Trademarks" xml:space="preserve"><value>Not affiliated with Nintendo or the Dolphin project. Nintendo and GameCube are trademarks of Nintendo.</value></data>
+  <data name="Message_Title" xml:space="preserve"><value>Nautic</value></data>
+  <data name="Message_Error" xml:space="preserve"><value>Error</value></data>
+  <data name="Message_Warning" xml:space="preserve"><value>Warning</value></data>
+  <data name="Message_Question" xml:space="preserve"><value>Question</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>No</value></data>
+  <data name="Dialog_Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="Launch_SettingsNeeded" xml:space="preserve"><value>Oops! Nautic isn't ready yet.
+
+Please check your settings before continuing.</value></data>
+  <data name="Launch_OpenSettings" xml:space="preserve"><value>Open Nautic Settings</value></data>
+  <data name="Library_AllFolders" xml:space="preserve"><value>All games</value></data>
+  <data name="Library_NoFolder" xml:space="preserve"><value>No folder</value></data>
+  <data name="Library_TopLevel" xml:space="preserve"><value>Top level</value></data>
+  <data name="Library_FolderSearch" xml:space="preserve"><value>Search folders</value></data>
+  <data name="Library_NewFolder" xml:space="preserve"><value>New folder</value></data>
+  <data name="Library_NewSubfolder" xml:space="preserve"><value>New subfolder</value></data>
+  <data name="Library_RenameFolder" xml:space="preserve"><value>Rename</value></data>
+  <data name="Library_MoveFolder" xml:space="preserve"><value>Move to…</value></data>
+  <data name="Library_DeleteFolder" xml:space="preserve"><value>Delete folder</value></data>
+  <data name="Library_MoveGames" xml:space="preserve"><value>Move to folder…</value></data>
+  <data name="Library_NewFolderFromSelection" xml:space="preserve"><value>New folder from selection</value></data>
+  <data name="Library_RemoveFromFolderAction" xml:space="preserve"><value>Remove from folder</value></data>
+  <data name="Library_FolderColumn" xml:space="preserve"><value>Folder</value></data>
+  <data name="Library_FolderPicker" xml:space="preserve"><value>Folder shown (Alt+Down)</value></data>
+  <data name="Library_MovedToFolder" xml:space="preserve"><value>{0} moved to “{1}”.</value></data>
+  <data name="Library_RemovedFromFolder" xml:space="preserve"><value>{0} removed from their folder.</value></data>
+  <data name="Library_FolderDeleted" xml:space="preserve"><value>Folder “{0}” deleted; its content moved up a level. No game was deleted.</value></data>
+  <data name="Library_OrganizationUnreadable" xml:space="preserve"><value>The folder organization file could not be read; it is left as it is and folders cannot be changed.</value></data>
+  <data name="Library_OrganizationNotSaved" xml:space="preserve"><value>The folders could not be saved: {0}</value></data>
+  <data name="Library_FolderEmptyName" xml:space="preserve"><value>Type a name for the folder.</value></data>
+  <data name="Library_FolderNameTooLong" xml:space="preserve"><value>A folder name can have up to {0} characters.</value></data>
+  <data name="Library_FolderInvalidCharacter" xml:space="preserve"><value>A folder name cannot contain / or \.</value></data>
+  <data name="Library_FolderDuplicateName" xml:space="preserve"><value>There is already a folder with that name here.</value></data>
+  <data name="Library_FolderTooDeep" xml:space="preserve"><value>Folders cannot be nested any deeper.</value></data>
+  <data name="Library_FolderIntoItself" xml:space="preserve"><value>A folder cannot be moved inside itself.</value></data>
+  <data name="Library_FolderUnknownFolder" xml:space="preserve"><value>That folder no longer exists.</value></data>
+  <data name="Key_Delete" xml:space="preserve"><value>Del</value></data>
+  <data name="Footer_StopSessionName" xml:space="preserve"><value>Stop session</value></data>
+  <data name="Pad_XInputController" xml:space="preserve"><value>XInput controller {0}</value></data>
+  <data name="Setup_DolphinDetected" xml:space="preserve"><value>Detected</value></data>
+  <data name="Setup_DolphinVerified" xml:space="preserve"><value>Verified</value></data>
+  <data name="Setup_BiosDetected" xml:space="preserve"><value>Detected</value></data>
+  <data name="Setup_BiosVerified" xml:space="preserve"><value>Verified</value></data>
+  <data name="Control_LeftBumper" xml:space="preserve"><value>Left bumper (LB)</value></data>
+  <data name="Control_RightBumper" xml:space="preserve"><value>Right bumper (RB)</value></data>
+  <data name="Control_LeftTrigger" xml:space="preserve"><value>Left trigger (LT)</value></data>
+  <data name="Control_RightTrigger" xml:space="preserve"><value>Right trigger (RT)</value></data>
+  <data name="Control_LeftStickClick" xml:space="preserve"><value>Left stick click (LS)</value></data>
+  <data name="Control_RightStickClick" xml:space="preserve"><value>Right stick click (RS)</value></data>
+  <data name="Control_DPad" xml:space="preserve"><value>D-pad</value></data>
+  <data name="Control_Up" xml:space="preserve"><value>{0} up</value></data>
+  <data name="Control_Down" xml:space="preserve"><value>{0} down</value></data>
+  <data name="Control_Left" xml:space="preserve"><value>{0} left</value></data>
+  <data name="Control_Right" xml:space="preserve"><value>{0} right</value></data>
+  <data name="Control_LeftStick" xml:space="preserve"><value>Left stick</value></data>
+  <data name="Control_RightStick" xml:space="preserve"><value>Right stick</value></data>
+  <data name="Control_Button" xml:space="preserve"><value>Button {0}</value></data>
+  <data name="Control_Axis" xml:space="preserve"><value>Axis {0}</value></data>
+  <data name="Control_Analog" xml:space="preserve"><value>{0} (analog)</value></data>
+  <data name="Library_Folders" xml:space="preserve"><value>Folders</value></data>
+  <data name="Library_ResetOrganization" xml:space="preserve"><value>Reset folder organization</value></data>
+  <data name="Library_ResetOrganizationQuestion" xml:space="preserve"><value>Reset the folder organization? Folders, placements and changes made here are lost and the folders follow the game directories again. No file is moved or deleted.</value></data>
+  <data name="Library_ResetOrganizationConfirm" xml:space="preserve"><value>Reset</value></data>
+  <data name="Library_OrganizationReset" xml:space="preserve"><value>Folder organization reset.</value></data>
+  <data name="Footer_InvalidChanges" xml:space="preserve"><value>Invalid changes not saved</value></data>
+  <data name="Footer_SaveFailed" xml:space="preserve"><value>Changes could not be saved</value></data>
+  <data name="Close_NotSavedQuestion" xml:space="preserve"><value>Some changes are not saved: a value is not valid or the settings could not be written. Close without them?</value></data>
+  <data name="Notice_LaunchNotSaved" xml:space="preserve"><value>Some changes are not saved. Correct or undo them before launching.</value></data>
+  <data name="Appearance_RestoreQuestion" xml:space="preserve"><value>Restore the original appearance? Every customization of the boot and the menu is lost.</value></data>
+  <data name="Appearance_RestoreConfirm" xml:space="preserve"><value>Restore</value></data>
+  <data name="About_CheckUpdates" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="Update_Checking" xml:space="preserve"><value>Checking for updates...</value></data>
+  <data name="Update_UpToDate" xml:space="preserve"><value>Nautic is up to date.</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>Could not check for updates.</value></data>
+  <data name="Update_NotConfigured" xml:space="preserve"><value>Update channel is not configured yet.</value></data>
+  <data name="Update_AvailableTitle" xml:space="preserve"><value>Update available</value></data>
+  <data name="Update_AvailableMessage" xml:space="preserve"><value>A new version of Nautic is available.</value></data>
+  <data name="Update_CurrentVersion" xml:space="preserve"><value>Current version</value></data>
+  <data name="Update_NewVersion" xml:space="preserve"><value>New version</value></data>
+  <data name="Update_ReleaseNotes" xml:space="preserve"><value>Release notes</value></data>
+  <data name="Update_Action" xml:space="preserve"><value>Update</value></data>
+  <data name="Update_WindowTitle" xml:space="preserve"><value>Nautic Updater</value></data>
+  <data name="Update_Heading" xml:space="preserve"><value>Updating Nautic</value></data>
+  <data name="Update_RecoveringHeading" xml:space="preserve"><value>Recovering Nautic</value></data>
+  <data name="Update_StatePreparing" xml:space="preserve"><value>Preparing update...</value></data>
+  <data name="Update_StateDownloading" xml:space="preserve"><value>Downloading...</value></data>
+  <data name="Update_StateVerifying" xml:space="preserve"><value>Verifying...</value></data>
+  <data name="Update_StateWaiting" xml:space="preserve"><value>Waiting for Nautic to close...</value></data>
+  <data name="Update_StateInstalling" xml:space="preserve"><value>Installing update...</value></data>
+  <data name="Update_StateRecovering" xml:space="preserve"><value>Restoring previous version...</value></data>
+  <data name="Update_DownloadBytesOf" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Update_HintWaiting" xml:space="preserve"><value>The update continues when Nautic closes. Dolphin is never closed for you.</value></data>
+  <data name="Update_HintInstalling" xml:space="preserve"><value>Nautic Settings opens automatically when the update finishes.</value></data>
+  <data name="Update_HintRecovering" xml:space="preserve"><value>Restoring the original files from the local backup.</value></data>
+  <data name="Update_Finished" xml:space="preserve"><value>Nautic {0} is installed.</value></data>
+  <data name="Update_RecoveredTitle" xml:space="preserve"><value>Nautic {0} has been restored.</value></data>
+  <data name="Update_Reopening" xml:space="preserve"><value>Opening Nautic Settings...</value></data>
+  <data name="Update_ErrorTitle" xml:space="preserve"><value>The update could not be installed.</value></data>
+  <data name="Update_ErrorKept" xml:space="preserve"><value>Nautic {0} has been kept unchanged. Check the log for details.</value></data>
+  <data name="Update_ErrorRecoveryIncomplete" xml:space="preserve"><value>The interrupted update could not be fully restored. Check the log and run the preserved updater in .nautic-update\runner to recover.</value></data>
+  <data name="Update_OpenLog" xml:space="preserve"><value>Open log</value></data>
+  <data name="Update_CloseSessionFirst" xml:space="preserve"><value>Close the active Dolphin session before updating Nautic.</value></data>
+  <data name="Update_StartFailed" xml:space="preserve"><value>Nautic Updater could not be started.</value></data>
+  <data name="Update_LocationNotSupported" xml:space="preserve"><value>Nautic can only update itself on a local drive. To update it here, extract the new ZIP over the Nautic folder.</value></data>
+  <data name="Update_InProgressNotice" xml:space="preserve"><value>Nautic is currently updating. Wait for the update to finish and try again.</value></data>
+  <data name="Update_PendingRecoveryNotice" xml:space="preserve"><value>A previous Nautic update was interrupted. Open Nautic Settings or run .nautic-update\runner\Nautic Updater.exe to recover before launching.</value></data>
+  <data name="Update_CorruptTransactionNotice" xml:space="preserve"><value>An incomplete or damaged update folder (.nautic-update) was detected and preserved. Check the log before starting another update.</value></data>
+  <data name="Update_ErrorJournalPersistFailed" xml:space="preserve"><value>Files were updated, but the final status could not be saved. Recovery files were preserved; check the log for details.</value></data>
+</root>

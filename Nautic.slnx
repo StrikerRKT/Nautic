@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Nautic.App/Nautic.App.csproj" />
+  <Project Path="src/Nautic.Core/Nautic.Core.csproj" />
+  <Project Path="src/Nautic.Dolphin/Nautic.Dolphin.csproj" />
+  <Project Path="src/Nautic.Platform.Windows/Nautic.Platform.Windows.csproj" />
+  <Project Path="src/Nautic.Presentation/Nautic.Presentation.csproj" />
+</Solution>

@@ -1,0 +1,154 @@
+Nautic's own code is Copyright (c) 2026 StrikerRKT. It is free software: you can
+redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 2 of the
+License, or (at your option) any later version. It is distributed WITHOUT ANY
+WARRANTY. Text: [[gpl-2.0]]. Source code: https://github.com/StrikerRKT/Nautic
+
+Nautic includes the components listed in sections 01 to 03. Each keeps its own
+license. Section 04 lists the software that Nautic uses but does not include.
+Section 06 reproduces the complete license texts and original notices.
+
+Nautic is not affiliated with Nintendo or the Dolphin project. Nintendo and
+GameCube are trademarks of Nintendo.
+
+## 01. Application components
+
+CommunityToolkit.Mvvm 8.4.2
+  Copyright  (c) .NET Foundation and Contributors
+  License    MIT; the package's own third-party notices are included
+  Text       [[mvvm]]
+  Files      System\CommunityToolkit.Mvvm.dll
+
+.NET application host
+  Copyright  (c) .NET Foundation and Contributors
+  License    MIT; the .NET third-party notices are included
+  Text       [[dotnet]] and [[dotnet-notices]]
+  Files      Nautic.exe, Nautic Settings.exe, System\Nautic Updater.exe
+
+## 02. Dolphin Boot
+
+The GameCube menu program.
+
+  License    GNU General Public License, version 2
+  Text       [[gpl-2.0]]
+  Files      System\firmware\dolphin-boot
+
+Origin
+
+Dolphin Boot is adapted to Dolphin from:
+- CubiBoot New UI by DarthMotzkus
+  (https://github.com/DarthMotzkus/cubiboot-new-ui), a fork of
+- cubiboot by makeo (https://github.com/makeo/cubiboot), itself based on
+- cubeboot by Team OffBroadway (https://github.com/OffBroadway/cubeboot).
+
+The grid menu is by Ben Hetherington. The stock disc screen is by Jpe230. The
+menu disc banner is a modification of cubiboot's banner art, distributed under
+the same license.
+
+[[credits]] reproduces the credits of the original program, unmodified. They
+also name Metaphrasis, which Dolphin Boot does not contain.
+
+Source code
+
+The complete corresponding source code of this program is the firmware folder of
+Nautic's source code for the same version. It is offered from the same place as
+this package, at no charge. tools/firmware/reproduce.sh in that source code
+rebuilds the program and compares it byte for byte with the SHA-256 in
+System\firmware\dolphin-boot\contract.json.
+
+Parts under the GNU General Public License, version 2 or a later one
+
+- Swiss (https://github.com/emukidid/swiss-gc), and code adapted from it:
+  mcp.c, mcp.h, Copyright (c) 2022, Extrems <extrems@extremscorner.org>;
+  usbgecko.c, Copyright (c) 2019-2021, Extrems <extrems@extremscorner.org>.
+- gcm.h, Copyright (C) 2005-2006 The GameCube Linux Team,
+  Copyright (C) 2005,2006 Albert Herranz.
+- iplboot (https://github.com/redolution/iplboot): boot loader code, with
+  SideStep by softdev (2007).
+
+Parts under the MIT License
+
+- PCG random numbers, Copyright 2014-2017 Melissa O'Neill
+  <oneill@pcg-random.org>, and the PCG Project contributors (pcg_basic.h:
+  Copyright 2014-2019 Melissa O'Neill <oneill@pcg-random.org>). Text: [[pcg]].
+- ini, Copyright (c) 2016 rxi. Text: [[parts]].
+- GRRLIB, Copyright (c) 2009-2021 The GRRLIB Team. Text: [[parts]].
+- pmalloc, Copyright 2023 Tom Cully. Text: [[parts]].
+- libcsp (CRC-32C), Copyright (c) 2009-2021 CSP Contributors. Text: [[parts]].
+
+Parts under BSD-style, zlib or other permissive licenses
+
+- libogc2: Michael Wiedenbauer (shagkur), Dave Murphy (WinterMute), Extrems'
+  Corner.org, and the authors of the parts it includes (OAR, Hermes, Doug Lea,
+  i-cubed ltd., Division Incorporated). Text: [[libogc2]].
+- newlib and picolibc: Red Hat, Inc.; Cygnus Support; The Regents of the
+  University of California, and others. This product includes software developed
+  by the University of California, Berkeley and its contributors.
+  Text: [[newlib]].
+- FatFs, Copyright (C) 2025, ChaN. Text: [[parts]].
+- tinf (CRC-32), Copyright (c) 1998-2019 Joergen Ibsen. Text: [[parts]].
+- elf_abi.h, Copyright (c) 1995, 1996, 2001, 2002 Erik Theisen.
+  Text: [[parts]].
+- rpl_vsnprintf.c, Copyright (c) 1995 Patrick Powell, Copyright (c) 2008 Holger
+  Weiss. Text: [[parts]].
+
+Parts without conditions on notices
+
+- bootrom descrambler, Copyright 2008 Segher Boessenkool
+  <segher@kernel.crashing.org>.
+- arith64 by glitchub (public domain).
+- Code from the decompilation projects zeldaret/tp, zeldaret/tww,
+  projectPiki/pikmin2 and ACreTeam/ac-decomp (CC0 1.0), and from
+  PrimeDecomp/prime and doldecomp/melee.
+- GCC's support code (libgcc and start-up files), under the GPL, version 3 or
+  later, with the GCC Runtime Library Exception.
+
+## 03. Fonts and controller artwork
+
+GAMECUBEN DualSet typeface (GameCube.ttf)
+  Authors    bleutuna.com and Q Manning, 2001
+  License    Used and distributed in Nautic with its authors' permission
+  Files      Embedded in System\Nautic.dll
+
+  The typeface is unmodified. Nautic uses it for the text boot logo and does not
+  install it in Windows.
+
+Controllercons 2.1 (controller drawings)
+  Copyright  (c) 2023 Kieran McClung (https://github.com/controllercons)
+  License    SIL Open Font License 1.1, with the author's permission
+  Text       [[controllercons]]
+  Files      Embedded in System\Nautic.dll
+
+  Nautic's controller drawings are derived from the duotone icons: split into
+  controls, scaled, with trigger tabs added. They are distributed under the same
+  license and are not sold by themselves.
+
+## 04. External dependencies
+
+This software is not part of the package. The user installs it, under its own
+license.
+
+Microsoft .NET 10 Desktop Runtime (x64)
+  License    MIT
+  Use        Nautic runs on it
+
+Dolphin and DolphinTool
+  License    GPL-2.0-or-later
+  Use        Nautic only runs them
+
+GameTDB (https://www.gametdb.com)
+  Use        Game names are read from the title lists inside the user's Dolphin
+             installation; nothing is downloaded
+
+## 05. Acknowledgements
+
+- The text boot logo follows the composition of trevor.cafe/logo; no code of it
+  is included.
+- The Switch controller decoder follows SDL's button order for simple-mode
+  reports; no SDL code is included.
+
+## 06. License texts and original notices
+
+The texts below are complete and unmodified. Each one starts with its number, the
+components it covers and where it comes from. Where a text joins the notices of
+several files, the lines that introduce each notice are Nautic's.

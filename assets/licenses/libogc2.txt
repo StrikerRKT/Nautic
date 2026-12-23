@@ -1,0 +1,198 @@
+libogc2 (https://github.com/extremscorner/libogc2), revision c0bed66, linked into Dolphin Boot.
+Its start-up code (ogc_crt0.S) is based on crt0.s by Costis. The general licence comes first;
+the notices of the files that carry their own follow, copied from them.
+
+----------------------------------------------------------------------
+
+Copyright (C) 2004 - 2026
+  Michael Wiedenbauer (shagkur)
+  Dave Murphy (WinterMute)
+  Extrems' Corner.org
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any
+damages arising from the use of this software.
+
+Permission is granted to anyone to use this software for any
+purpose, including commercial applications, and to alter it and
+redistribute it freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you
+   must not claim that you wrote the original software. If you use
+   this software in a product, an acknowledgment in the product
+   documentation would be appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and
+   must not be misrepresented as being the original software.
+3. This notice may not be removed or altered from any source
+   distribution.
+
+Files under this licence with other copyright lines:
+
+libogc/argv.c -
+Copyright (C) 2008 - 2025
+Michael Wiedenbauer (shagkur)
+Dave Murphy (WinterMute)
+Extrems' Corner.org
+
+libogc/arqueue.c, libogc/audio.c, libogc/cond.c, libogc/decrementer.c,
+libogc/decrementer_handler.S, libogc/irq_handler.S, libogc/lwp_heap.c, libogc/lwp_messages.c,
+libogc/lwp_mutex.c, libogc/lwp_objmgr.c, libogc/lwp_priority.c, libogc/lwp_queue.c,
+libogc/lwp_sema.c, libogc/lwp_stack.c, libogc/lwp_threadq.c, libogc/message.c,
+libogc/semaphore.c, libogc/sys_state.c, libogc/system_alarm.c, libogc/video_asm.S -
+Copyright (C) 2004 - 2025
+Michael Wiedenbauer (shagkur)
+Dave Murphy (WinterMute)
+Extrems' Corner.org
+
+libc/mallocr.c, libogc/lock_supp.c, libogc/threads_supp.c -
+Copyright (C) 2026 Extrems' Corner.org
+
+libogc/n64.c -
+Copyright (C) 2019 - 2026 Extrems' Corner.org
+
+libogc/si_steering.c -
+Copyright (C) 2017 - 2026 Extrems' Corner.org
+
+----------------------------------------------------------------------
+
+libogc/cond.c, libogc/lwp.c, libogc/lwp_heap.c, libogc/lwp_messages.c, libogc/lwp_mutex.c,
+libogc/lwp_objmgr.c, libogc/lwp_priority.c, libogc/lwp_queue.c, libogc/lwp_sema.c,
+libogc/lwp_stack.c, libogc/lwp_threadq.c, libogc/lwp_threads.c, libogc/lwp_watchdog.c,
+libogc/lwp_wkspace.c, libogc/message.c, libogc/mutex.c, libogc/semaphore.c, libogc/sys_state.c,
+libogc/system_alarm.c -
+Copyright (C) 1989-1999 On-Line Applications Research Corporation (OAR).
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------
+
+libogc/lwp_handler.S -
+Author:	Andrew Bray <andy@i-cubed.co.uk>
+
+COPYRIGHT (c) 1995 by i-cubed ltd.
+
+To anyone who acknowledges that this file is provided "AS IS"
+without any express or implied warranty:
+    permission to use, copy, modify, and distribute this file
+    for any purpose is hereby granted without fee, provided that
+    the above copyright notice and this notice appears in all
+    copies, and that the name of i-cubed limited not be used in
+    advertising or publicity pertaining to distribution of the
+    software without specific, written prior permission.
+    i-cubed limited makes no representations about the suitability
+    of this software for any purpose.
+
+----------------------------------------------------------------------
+
+libc/malloc.c -
+Copyright 2023 Doug Lea
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----------------------------------------------------------------------
+
+libogc/newlibc.c -
+COPYRIGHT (c) 1994 by Division Incorporated
+
+To anyone who acknowledges that this file is provided "AS IS"
+without any express or implied warranty:
+    permission to use, copy, modify, and distribute this file
+    for any purpose is hereby granted without fee, provided that
+    the above copyright notice and this notice appears in all
+    copies, and that the name of Division Incorporated not be
+    used in advertising or publicity pertaining to distribution
+    of the software without specific, written prior permission.
+    Division Incorporated makes no representations about the
+    suitability of this software for any purpose.
+
+----------------------------------------------------------------------
+
+libogc/video.c -
+video.c -- VIDEO subsystem
+
+Copyright (C) 2004 - 2026
+  Michael Wiedenbauer (shagkur)
+  Dave Murphy (WinterMute)
+  Extrems' Corner.org
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ 1. Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation and/or
+    other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products derived
+    from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------
+
+libasnd/asndlib.c -
+ASNDLIB -> accelerated sound lib using the DSP
+
+Copyright (c) 2008 Hermes <www.entuwii.net>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are
+permitted provided that the following conditions are met:
+
+- Redistributions of source code must retain the above copyright notice, this list of
+conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright notice, this list
+of conditions and the following disclaimer in the documentation and/or other
+materials provided with the distribution.
+- The names of the contributors may not be used to endorse or promote products derived
+from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL
+THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
+THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
